@@ -1,0 +1,39 @@
+# Arquivos gerados pelo Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.dart_tool/
+build/
+
+# Arquivos de IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Arquivos de configuração de ambiente
+config/.env
+
+# Logs
+*.log
+
+# Dependências do macOS (CocoaPods)
+ios/Pods/
+ios/Flutter/ephemeral_plugins.xcconfig
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/.symlinks/
+ios/Runner.xcworkspace
+
+# Dependências do Android (Gradle)
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+.gradle/
+captures/
+
+# Outros
+*.DS_Store
+pubspec.lock
